@@ -1,0 +1,9 @@
+<div style="max-width: 940px; margin: 1.5rem auto;">
+  <iframe
+    src="https://YOURNAME.github.io/YOURREPO/altitude-oxygen.html"
+    style="width: 100%; height: 900px; border: 0; border-radius: 12px; display: block;"
+    loading="lazy"
+    title="Effect of altitude on PaO2 and SaO2"
+    allow="fullscreen">
+  </iframe>
+</div>
